@@ -17,7 +17,7 @@ a simpler data structure.
 
 - **Refreshed and Restated Data:** To ensure consistency across the full time series in accordance
   with updated definitions, earlier periods from JFM 2018 have also been restated. All the metrics
-  core to the Pulse ecosystem have been updated till AMJ 2026.
+  core to the Pulse ecosystem have been updated till JAS 2026.
 
 - **Simpler Transaction Category Structure:** The previous split (P2P, RCBP, FS, Merchant, and
   Others) was difficult to interpret - particularly within the &quot;FS (Financial Services)&quot; and &quot;Others&quot;
@@ -46,7 +46,7 @@ boundary will reflect a change in methodology rather than a change in underlying
 
 ### Data Coverage:
 
-This repository contains data spanning from Q1 2018 (January - March) through Q2 2026 (April - June).
+This repository contains data spanning from Q1 2018 (January - March) through Q3 2026 (July - September).
 
 ### ~~Upcoming Release:~~ Released:
 
