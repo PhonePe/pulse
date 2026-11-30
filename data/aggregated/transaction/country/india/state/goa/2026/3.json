@@ -1,0 +1,1 @@
+{"success":true,"code":"SUCCESS","data":{"transactionData":[{"name":"P2P","paymentInstruments":[{"type":"TOTAL","count":15193174}]},{"name":"Retail","paymentInstruments":[{"type":"TOTAL","count":37801320}]},{"name":"Utility","paymentInstruments":[{"type":"TOTAL","count":2737703}]}]},"responseTimestamp":1794556346921}

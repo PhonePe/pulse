@@ -1,0 +1,1 @@
+{"success":true,"code":"SUCCESS","data":{"states":null,"districts":[{"entityName":"south andaman district","metric":{"type":"TOTAL","count":7214643}},{"entityName":"north and middle andaman district","metric":{"type":"TOTAL","count":663919}},{"entityName":"nicobar district","metric":{"type":"TOTAL","count":317181}}]},"responseTimestamp":1794556359947}
